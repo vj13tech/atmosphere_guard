@@ -1,0 +1,5 @@
+{
+  "name": "Atmosphere Guard",
+  "description": "Real-time Weather & Safety - Clean, vibrant weather app with Air Quality Index and safety tips.",
+  "requestFramePermissions": ["geolocation"]
+}
